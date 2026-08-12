@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <title>Portfolio Website</title>
+</head>
+<body>
+    <nav>
+        <div class="logo" data-aos="zoom-in" data-aos-duration="1500">
+            Baranishree <span>S</span>
+        </div>
+        <div class="nav-container">
+            <div class="links">
+                <a href="#home" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100">Home</a>
+                <a href="#about" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200">About</a>
+                <a href="#skills" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="300">Skills</a>
+                <a href="#education" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="400">Education</a>
+                <a href="#projects" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="500">Projects</a>
+            </div>
+        </div>
+        <a class="contact-btn" href="#contact">Contact</a>
+        <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        <div class="dropdown">
+            <div class="links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>    
+        </div>
+    </nav>
+    <section id="home" class="section active">
+        <div class="main-container">
+            <div class="content">
+                <h1 data-aos="fade-right" data-aos-duration="1500" data-aos-delay="600">Baranishree <span>S</span></h1>
+                <div data-aos="fade-left" data-aos-duration="1500" data-aos-delay="800" class="typewriter">I'm a <span class="typewriter-text"></span><label for="">|</label></div>
+                <p data-aos="flip-down" data-aos="fade-duration" data-aos-delay="1000">Passionate Electronics and Communication Engineering student with strong interest in Software Development and Web Technologies.</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/barani-shree-b96831329/" target="_blank"><i class="fa-brands fa-linkedin" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1200"></i></a>
+                    <a href="https://github.com/baranishree" target="_blank"><i class="fa-brands fa-github" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1300"></i></a>
+                </div>
+                <!-- quick contact removed to avoid duplicate contact pages -->
+                <a class="cv-button" href="#about" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1700">View Resume</a>
+            </div>
+            <div class="image" data-aos="zoom-in" data-aos-duration="2000">
+                <a href="#home" class="logo-mark" aria-label="Baranishree logo">
+                    <svg width="260" height="260" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+                        <defs>
+                            <linearGradient id="g1" x1="0" x2="1">
+                                <stop offset="0%" stop-color="#7C3AED" />
+                                <stop offset="100%" stop-color="#E11D48" />
+                            </linearGradient>
+                            <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                                <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000" flood-opacity="0.35"/>
+                            </filter>
+                        </defs>
+                        <g filter="url(#shadow)">
+                            <circle cx="130" cy="100" r="90" fill="url(#g1)" />
+                        </g>
+                        <text x="50%" y="58%" text-anchor="middle" fill="#fff" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="72">BS</text>
+                        <text x="50%" y="83%" text-anchor="middle" fill="#fff" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="18">Baranishree S</text>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p class="lead">Electronics & Communication engineering undergraduate focused on building practical software and embedded systems. I bridge hardware understanding with front-end development to create polished, user-centered applications and IoT solutions.</p>
+            <div class="cards-grid" style="margin-top:18px">
+                <div class="card">
+                    <div class="card-media">🧭</div>
+                    <div class="card-body">
+                        <h4>Career Objective</h4>
+                        <p>To secure hands-on roles in software or IoT product teams where I can apply embedded programming, web technologies, and problem-solving to deliver real-world impact while continuing to learn advanced system design.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-media">⚙️</div>
+                    <div class="card-body">
+                        <h4>Core Strengths</h4>
+                        <p>Embedded C, Arduino projects, responsive UI design, quick prototyping, and cross-disciplinary collaboration between hardware and web stacks.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-media">🚀</div>
+                    <div class="card-body">
+                        <h4>Highlights</h4>
+                        <p>Built a Smart Home Automation prototype, completed internships in web and embedded domains, and optimized full-stack features in a freelance marketplace project.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:28px; display:grid; grid-template-columns: 1fr 1fr; gap:18px; align-items:start;">
+                <div>
+                    <h3 style="margin-bottom:8px">Experience Snapshot</h3>
+                    <ul style="color:var(--muted)">
+                        <li><strong>Web Development Intern</strong> — Built responsive pages and UI features at Proplus Technologies.</li>
+                        <li><strong>ES-IoT Intern</strong> — Worked with embedded sensors and edge analytics at Emglitz Technologies.</li>
+                        <li><strong>Smart Home Automation</strong> — Designed sensor-driven automation with real-time control using Arduino.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="margin-bottom:8px">Goals & Growth</h3>
+                    <p style="color:var(--muted)">Short term: deepen full-stack web skills and learn cloud IoT pipelines. Long term: lead product engineering for connected systems focusing on reliability and UX.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <p class="lead">Key technologies and tools I work with.</p>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-media">
+                        <!-- web icon -->
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z" stroke="url(#g)" stroke-width="1" fill="none"/></svg>
+                    </div>
+                    <div class="card-body">
+                        <h4>Web Development</h4>
+                        <p>HTML, CSS, responsive front-end development and UI design.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-media"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="2" fill="currentColor"/></svg></div>
+                    <div class="card-body">
+                        <h4>Programming</h4>
+                        <p>Java basics and algorithmic problem solving.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-media"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="8" fill="currentColor"/></svg></div>
+                    <div class="card-body">
+                        <h4>IoT & Embedded</h4>
+                        <p>Arduino IDE, Embedded C, sensor integration and data collection.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-media"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18" stroke="currentColor" stroke-width="2"/></svg></div>
+                    <div class="card-body">
+                        <h4>Databases</h4>
+                        <p>MySQL basics and data modeling for small apps.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="margin-top:28px">Soft Skills</h3>
+            <div class="cards-grid">
+                <div class="card"><div class="card-media">📈</div><div class="card-body"><h4>Growth Mindset</h4><p>Always learning and improving.</p></div></div>
+                <div class="card"><div class="card-media">⏱️</div><div class="card-body"><h4>Time Management</h4><p>Prioritize tasks and meet deadlines.</p></div></div>
+                <div class="card"><div class="card-media">🤝</div><div class="card-body"><h4>Teamwork</h4><p>Collaborative and communicative in group settings.</p></div></div>
+                <div class="card"><div class="card-media">🔧</div><div class="card-body"><h4>Adaptability</h4><p>Quick to pick up new tools and workflows.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-media">🎓</div>
+                    <div class="card-body">
+                        <h4>B.E. Electronics & Communication Engineering</h4>
+                        <p>V.S.B College of Engineering Technical Campus, Coimbatore — CGPA: 8.23 (2023–2027)</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-media">🏫</div>
+                    <div class="card-body">
+                        <h4>Higher Secondary Certificate (HSC)</h4>
+                        <p>Government Girls Higher Secondary School, Attur — 67.2% (2021–2023)</p>
+                    </div>
+                </div>
+            </div>
+            <h3 style="margin-top:28px">Internships and Training</h3>
+            <div class="cards-grid">
+                <div class="card"><div class="card-media">💻</div><div class="card-body"><h4>Web Development</h4><p>Proplus Technologies (2025)</p></div></div>
+                <div class="card"><div class="card-media">🔌</div><div class="card-body"><h4>Internet of Things (IoT)</h4><p>Emglits Technologies (2025)</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project card">
+                <div class="card-media">🔌</div>
+                <div class="card-body">
+                    <h4>Smart Home Automation | IoT</h4>
+                    <p>Technologies: Arduino IDE, Embedded C, IoT Sensors. Developed a Smart Home Automation System to control electrical appliances using IoT technology. Integrated sensors and microcontroller to automate home devices, programmed embedded C for real-time control.</p>
+                </div>
+            </div>
+            <div class="project card">
+                <div class="card-media">🌐</div>
+                <div class="card-body">
+                    <h4>GIGFLEX — Distributed Freelance Marketplace Portal (FullStack)</h4>
+                    <p>TechStack: React.js, Node.js, Express.js, MongoDB, REST API, JWT. Built dual-role ecosystem, optimized MongoDB schemas, reduced query latency by 40%, secured pipelines using JWT and hashing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2>Certifications</h2>
+            <ul>
+                <li>IoT and Edge Computing | Infosys SpringBoard</li>
+                <li>Introduction to Industry 4.0 and Industrial Internet of Things | ELITE</li>
+                <li>Principles of Modern CDMA / MIMO / OFDM Wireless Communication | ELITE</li>
+                <li>NPTEL courses</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="workshop" class="section">
+        <div class="container">
+            <h2>Workshops & Extra</h2>
+            <p>Participated in an intensive workshop on Raspberry Pi, Be10x and Power BI to understand real world industrial applications.</p>
+            <p>Event Coordinator — Directed participant crowd control and registration workflows for a national-level technical symposium (2025).</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <p class="lead">I'd love to hear from you — whether it's a project, internship opportunity, or collaboration.</p>
+            <div class="contact-grid">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks — this demo form does not send emails.');">
+                    <label for="name">Your name</label>
+                    <input id="name" type="text" placeholder="Jane Doe" required>
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="jane@example.com" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Tell me about your project..."></textarea>
+                    <button class="btn" type="submit">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h4>Contact Details</h4>
+                        <p>Email: <a href="mailto:baranisara567@gmail.com">baranisara567@gmail.com</a></p>
+                        <p>Phone: <a href="tel:+919698657657">+91 96986 57657</a></p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Profiles</h4>
+                        <p>LinkedIn: <a href="https://www.linkedin.com/in/barani-shree-b96831329/" target="_blank">View profile</a></p>
+                        <p>GitHub: <a href="https://github.com/baranishree" target="_blank">github.com/baranishree</a></p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Declaration</h4>
+                        <p>I hereby declare that all the information provided above is true and accurate to the best of my knowledge and belief — Baranishree S</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({offset:0});
+    </script>
+</body>
+</html>
